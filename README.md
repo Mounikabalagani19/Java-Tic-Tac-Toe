@@ -21,6 +21,7 @@ Tic Tac Toe is a console-based Java game where two players take turns marking sp
 - Scanner Class
   
 **Project Structure**
+```text
 Java-Tic-Tac-Toe/
 │
 ├── Screenshots/
@@ -30,6 +31,8 @@ Java-Tic-Tac-Toe/
 │
 ├── tic_tac_toe.java
 └── .gitignore
+└── .gitignore
+```
 
 **Compile the program:**
 ```bash
