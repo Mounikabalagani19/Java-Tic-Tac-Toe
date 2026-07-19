@@ -1,4 +1,4 @@
-**Tic Tac Toe Game (Java)**
+## Tic Tac Toe Game (Java)
 **Overview**
 
 Tic Tac Toe is a console-based Java game where two players take turns marking spaces on a 3×3 board using X and O. The game checks for winning combinations across rows, columns, and diagonals and declares the winner or a draw accordingly.
@@ -51,13 +51,13 @@ java tic_tac_toe
   
 **Screenshots**
 
-### Game Start
+**Game Start**
 Game Start[game_start.png]
 
-### Player X Wins
+**Player X Wins**
 Player X Wins[player_x_win.png]
 
-### Draw Match
+**Draw Match**
 Draw Match[draw_match.png]
 
 **Concepts Practiced**
